@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>スロットル回転アニメーション</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="circle-container">
+            <div class="circle" id="circle">
+                <!-- 円の周りの四角形は動的に生成されます -->
+            </div>
+        </div>
+        
+        <div class="control-panel">
+            <button class="arrow-button" id="left-button">←</button>
+            <div class="rounded-rectangle">
+                <div class="selected-model-label" id="selected-model-label">選択モデル</div>
+            </div>
+            <button class="arrow-button" id="right-button">→</button>
+        </div>
+        
+        <div class="instructions">
+            <p>現在の角度: <span id="angle">0</span>°</p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
